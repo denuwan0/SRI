@@ -1,0 +1,7 @@
+// SRI ROUTES
+$routes->get('sri', 'Sri::index');
+$routes->get('api/sri/session', 'Sri::sessionInfo');
+$routes->post('api/sri/login', 'Sri::login');
+$routes->post('api/sri/logout', 'Sri::logout');
+$routes->post('api/sri/chat', 'Sri::chat');
+$routes->post('api/sri/delete', 'Sri::deleteMemory');

@@ -1,0 +1,1 @@
+{"name":"sri-assistant","version":"0.1.0","private":true,"scripts":{"css":"tailwindcss -i public/sri/tailwind.input.css -o public/sri/style.css --minify"},"devDependencies":{"tailwindcss":"3.4.17"}}
